@@ -1,0 +1,73 @@
+BALANCE SHEET
+As at March 31, 2023
+
+ASSETS
+Current Assets:
+Cash and Cash Equivalents: ₹2,725,100
+Accounts Receivable: ₹850,000
+Inventory: ₹1,200,000
+Total Current Assets: ₹4,775,100
+
+Non-Current Assets:
+Property, Plant and Equipment: ₹5,000,000
+Accumulated Depreciation: (₹1,000,000)
+Net Property, Plant and Equipment: ₹4,000,000
+Total Assets: ₹8,775,100
+
+LIABILITIES AND EQUITY
+Current Liabilities:
+Accounts Payable: ₹500,000
+Short-term Loans: ₹1,000,000
+Total Current Liabilities: ₹1,500,000
+
+Non-Current Liabilities:
+Long-term Loans: ₹2,000,000
+Total Liabilities: ₹3,500,000
+
+Equity:
+Share Capital: ₹3,000,000
+Retained Earnings: ₹2,275,100
+Total Equity: ₹5,275,100
+Total Liabilities and Equity: ₹8,775,100
+
+PROFIT AND LOSS ACCOUNT
+For the year ended March 31, 2023
+
+Revenue:
+Sales: ₹12,000,000
+Other Income: ₹100,000
+Total Revenue: ₹12,100,000
+
+Expenses:
+Cost of Goods Sold: ₹8,000,000
+Operating Expenses: ₹2,500,000
+Depreciation: ₹200,000
+Interest Expense: ₹150,000
+Total Expenses: ₹10,850,000
+
+Profit Before Tax: ₹1,250,000
+Tax Expense: ₹375,000
+Net Profit: ₹875,000
+
+CASH FLOW STATEMENT
+For the year ended March 31, 2023
+
+Operating Activities:
+Net Profit: ₹875,000
+Adjustments for:
+Depreciation: ₹200,000
+Changes in Working Capital: ₹150,000
+Net Cash from Operating Activities: ₹1,225,000
+
+Investing Activities:
+Purchase of Fixed Assets: (₹500,000)
+Net Cash from Investing Activities: (₹500,000)
+
+Financing Activities:
+Loan Repayment: (₹300,000)
+Dividend Paid: (₹200,000)
+Net Cash from Financing Activities: (₹500,000)
+
+Net Increase in Cash: ₹225,000
+Cash at Beginning: ₹2,500,100
+Cash at End: ₹2,725,100

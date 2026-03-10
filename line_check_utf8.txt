@@ -1,0 +1,50 @@
+﻿    /* Sidebar Navigation Items */
+    .nav-item {
+        display: flex;
+        align-items: center;
+        padding: 0.85rem 1rem;
+        border-radius: 0.75rem;
+        margin-bottom: 0.5rem;
+        cursor: pointer;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        border: 1px solid transparent;
+        color: var(--text-muted);
+        text-decoration: none;
+        background: transparent;
+        width: 100%;
+        text-align: left;
+    }
+
+    .nav-item:hover {
+        background: rgba(59, 130, 246, 0.08);
+        color: var(--accent-color);
+        transform: translateX(4px);
+    }
+
+    .nav-item.active {
+        background: linear-gradient(90deg, rgba(59, 130, 246, 0.15) 0%, rgba(59, 130, 246, 0.02) 100%);
+        border-left: 4px solid var(--accent-color);
+        color: var(--text-main);
+        font-weight: 600;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-icon {
+        margin-right: 0.75rem;
+        font-size: 1.25rem;
+    }
+
+    /* Hide default radio buttons in sidebar */
+    [data-testid="stSidebar"] [data-testid="stRadio"] {
+        display: none;
+    }
+
+    /* Professional Sidebar Header */
+    .nav-section-title {
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--text-muted);
+        margin: 1.5rem 0 1rem 0.5rem;
+    }
